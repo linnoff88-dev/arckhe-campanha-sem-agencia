@@ -107,4 +107,4 @@ Manutenção do guia: `python3 ~/.claude/skills/projetos-landing-guia/assets/nov
 
 ## Licença
 
-MIT. Conteúdo aberto do [ARCKHÉ AI](https://arckhe).
+MIT. Conteúdo aberto do [ARCKHÉ AI](https://github.com/linnoff88-dev/arckhe-campanha-sem-agencia).

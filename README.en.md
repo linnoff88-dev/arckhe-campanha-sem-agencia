@@ -1,6 +1,6 @@
 # campanha-sem-agencia — create your own small business campaign in CapCut
 
-[![Campaign without an agency](guia/assets/banner-en.jpg)](https://inematds.github.io/campanha-sem-agencia/guia/en/)
+[![Campaign without an agency](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-campanha-sem-agencia/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -14,12 +14,12 @@ You want a product photo, a poster and a video for your next promotion without w
 
 ## 📖 User guide
 
-Full guide (landing page + step-by-step instructions): **https://inematds.github.io/campanha-sem-agencia/guia/en/**
+Full guide (landing page + step-by-step instructions): **https://linnoff88-dev.github.io/arckhe-campanha-sem-agencia/guia/en/**
 
 ## Start by pasting this into your agent (Claude Code or Codex)
 
 ```text
-Read the repository at https://github.com/inematds/campanha-sem-agencia (the README, prompts/PROMPTS.md and campanha.py).
+Read the repository at https://github.com/linnoff88-dev/arckhe-campanha-sem-agencia (the README, prompts/PROMPTS.md and campanha.py).
 Explain in plain language what it does and what it doesn't do. Don't install or change anything until I say yes.
 Once I say yes, download the kit into a folder of mine, run the tests and show me that they passed. Then ask me the questions
 from campanha.py one at a time, run campanha.py with my answers and show me roteiro.md and criterio.md.
@@ -45,7 +45,7 @@ Open [`prompts/PROMPTS.md`](prompts/PROMPTS.md), replace the text in `[brackets]
 
 ## Where to download it
 
-The kit comes as a folder with the script, the prompts and an example. It needs no installer. Repository: https://github.com/inematds/campanha-sem-agencia
+The kit comes as a folder with the script, the prompts and an example. It needs no installer. Repository: https://github.com/linnoff88-dev/arckhe-campanha-sem-agencia
 
 ---
 
@@ -54,7 +54,7 @@ The kit comes as a folder with the script, the prompts and an example. It needs 
 **Requirements:** Python 3.8 or later, standard library only (no `pip`, internet connection or API account required). Tested on Linux with Python 3.12 on 18 December 2026. On Windows, use `py` in place of `python3`.
 
 ```bash
-git clone https://github.com/inematds/campanha-sem-agencia
+git clone https://github.com/linnoff88-dev/arckhe-campanha-sem-agencia
 cd campanha-sem-agencia
 python3 -m unittest discover -s testes      # 20 tests
 python3 campanha.py                         # asks one thing at a time
@@ -107,4 +107,4 @@ To maintain the guide, use `python3 ~/.claude/skills/projetos-landing-guia/asset
 
 ## Licence
 
-MIT. Open content from [INEMA.CLUB](https://inema.club).
+MIT. Open content from [ARCKHÉ AI](https://arckhe).

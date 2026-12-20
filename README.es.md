@@ -1,6 +1,6 @@
 # campanha-sem-agencia — la campaña de tu negocio, hecha por ti en CapCut
 
-[![Campaña sin agencia](guia/assets/banner-es.jpg)](https://inematds.github.io/campanha-sem-agencia/guia/es/)
+[![Campaña sin agencia](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-campanha-sem-agencia/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -14,12 +14,12 @@ Quieres tener la foto, el cartel y el video para una fecha especial sin esperar 
 
 ## 📖 Guía de uso
 
-Guía completa (página de presentación y paso a paso): **https://inematds.github.io/campanha-sem-agencia/guia/es/**
+Guía completa (página de presentación y paso a paso): **https://linnoff88-dev.github.io/arckhe-campanha-sem-agencia/guia/es/**
 
 ## Empieza pegando esto en tu agente (Claude Code o Codex)
 
 ```text
-Lee el repositorio https://github.com/inematds/campanha-sem-agencia (el README, prompts/PROMPTS.md y campanha.py).
+Lee el repositorio https://github.com/linnoff88-dev/arckhe-campanha-sem-agencia (el README, prompts/PROMPTS.md y campanha.py).
 Explícame en palabras sencillas qué hace y qué no hace. No instales ni cambies nada antes de que te dé permiso.
 Cuando te dé permiso: descarga el kit en una carpeta mía, ejecuta las pruebas y muéstrame que pasaron. Luego hazme las preguntas
 de campanha.py una por una, ejecuta campanha.py con mis respuestas y muéstrame roteiro.md y criterio.md.
@@ -45,7 +45,7 @@ Abre [`prompts/PROMPTS.md`](prompts/PROMPTS.md), reemplaza lo que está entre `[
 
 ## ¿Dónde descargarlo?
 
-No hay instalador. El kit es una carpeta con el script, las instrucciones y un ejemplo. Repositorio: https://github.com/inematds/campanha-sem-agencia
+No hay instalador. El kit es una carpeta con el script, las instrucciones y un ejemplo. Repositorio: https://github.com/linnoff88-dev/arckhe-campanha-sem-agencia
 
 ---
 
@@ -54,7 +54,7 @@ No hay instalador. El kit es una carpeta con el script, las instrucciones y un e
 **Requisitos previos:** Python 3.8 o posterior, solo la biblioteca estándar (sin `pip`, sin conexión a internet y sin cuenta de API). Probado en Linux con Python 3.12 el 18/12/2026. En Windows, cambia `python3` por `py`.
 
 ```bash
-git clone https://github.com/inematds/campanha-sem-agencia
+git clone https://github.com/linnoff88-dev/arckhe-campanha-sem-agencia
 cd campanha-sem-agencia
 python3 -m unittest discover -s testes      # 20 pruebas
 python3 campanha.py                         # pregunta una cosa a la vez
@@ -107,4 +107,4 @@ Mantenimiento de la guía: `python3 ~/.claude/skills/projetos-landing-guia/asset
 
 ## Licencia
 
-MIT. Contenido abierto de [INEMA.CLUB](https://inema.club).
+MIT. Contenido abierto de [ARCKHÉ AI](https://arckhe).
